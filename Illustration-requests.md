@@ -16,7 +16,7 @@ unlimited complexity can be created in the form of computer programs.
 
 A sprawling fantasy city or machine might work well here.
 
-== Nesting ==
+## Nesting
 
 In chapter 2:
 
