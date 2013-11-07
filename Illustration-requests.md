@@ -4,7 +4,7 @@ The preferred format of the in-line illustrations is landscape (see http://eloqu
 
 As for style, I'm open to quite a lot of approaches. One thing I explicitly don't want is a 'goofy' tone—no newspaper-style funnies, word jokes, silly characters, and such. If you do a sketch, it's probably a good idea to get in touch with me to see if I like where you're going.
 
-== Universes of virtually unlimited complexity ==
+## Universes of virtually unlimited complexity
 
 This quote appear in the intro:
 
@@ -30,7 +30,7 @@ together to express arbitrarily complex computations.
 
 How do you visualize the recursive structure of language? I don't have a concrete suggestion, but if you can come up with something, let me know.
 
-== The farm ==
+## The farm
 
 In chapter 3:
 
@@ -50,7 +50,7 @@ to also print pigs.
 
 Draw animals!
 
-== Reduce ==
+## Reduce
 
 Chapter 5:
 
