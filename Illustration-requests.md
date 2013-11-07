@@ -47,7 +47,7 @@ with a hefty invoice of course), the farmer calls and tells us he's
 also started keeping pigs, and couldn't we please extend the software
 to also print pigs.
 ```
-
+Ivelin Demirov
 Draw animals!
 
 ## Reduce
