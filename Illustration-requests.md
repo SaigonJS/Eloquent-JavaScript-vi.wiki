@@ -4,6 +4,20 @@ The preferred format of the in-line illustrations is landscape (see http://eloqu
 
 As for style, I'm open to quite a lot of approaches. One thing I explicitly don't want is a 'goofy' tone—no newspaper-style funnies, word jokes, silly characters, and such. If you do a sketch, it's probably a good idea to get in touch with me to see if I like where you're going.
 
+## The mysterious computer
+
+In the introduction, there's this paragraph:
+
+```
+There is something of an inherent gap between us, squishy biological
+organisms with a talent for social and spatial reasoning, and the
+computer, a straightforward manipulator of meaningless data with none
+of our biases and instincts. Fortunately, there has been some great
+progress on bridging this gap in the past sixty years.
+```
+
+I don't want to do the obvious thing here (a robot and a human not understanding each other, with funny speech bubbles and such). But maybe a large, incomprehensible machine would work (without speech bubbles). Or some kind of representation of the computer's abstract world (but that's tricky--communicate with me before you start putting work into such a concept).
+
 ## Universes of virtually unlimited complexity
 
 This quote appear in the intro:
@@ -47,8 +61,8 @@ with a hefty invoice of course), the farmer calls and tells us he's
 also started keeping pigs, and couldn't we please extend the software
 to also print pigs.
 ```
-Ivelin Demirov will
-Draw animals!
+**Ivelin Demirov will
+Draw animals!**
 
 ## Reduce
 
