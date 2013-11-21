@@ -6,6 +6,8 @@ As for style, I'm open to quite a lot of approaches. One thing I explicitly don'
 
 ## The mysterious computer
 
+[Philip Tyrer is working on this]
+
 In the introduction, there's this paragraph:
 
 ```
@@ -63,6 +65,8 @@ to also print pigs.
 ```
 
 ## Reduce
+
+[Philip Tyrer is working on this]
 
 Chapter 5:
 
