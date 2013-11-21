@@ -79,4 +79,8 @@ new value. The value that comes out after the last element in the
 array has been handled is the result we want.
 ```
 
-Reduce is a very visualize-able algorithm. Something like a row of objects (animals? pans? books?) being reduced to find the biggest one, with a pairwise compare happening multiple times, picking out the biggest of two, and then continuing with that one and the next object in the row. 
+Reduce is a very visualize-able algorithm. Something like a row of objects (animals? pans? books?) being reduced to find the biggest one, with a pairwise compare happening multiple times, picking out the biggest of two, and then continuing with that one and the next object in the row.
+
+## Rabbit
+
+Chapter 6 uses a Rabbit class as example, and repeatedly falls back on using a killerRabbit object to demonstrates things. A killer rabbit, I expect, is a lot of fun to draw.
