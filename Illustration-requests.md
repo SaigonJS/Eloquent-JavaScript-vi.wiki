@@ -22,6 +22,7 @@ I don't want to do the obvious thing here (a robot and a human not understanding
 
 ## Universes of virtually unlimited complexity
 
+[Dyle MacGregor is working on this]
 This quote appear in the intro:
 
 ```
@@ -33,6 +34,7 @@ unlimited complexity can be created in the form of computer programs.
 A sprawling fantasy city or machine might work well here.
 
 ## Nesting
+[Dyle MacGregor is working on this]
 
 In chapter 2:
 
