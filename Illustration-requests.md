@@ -89,6 +89,4 @@ Reduce is a very visualize-able algorithm. Something like a row of objects (anim
 
 ## Rabbit
 
-[Alice Chang is working on this]
-
 Chapter 6 uses a Rabbit class as example, and repeatedly falls back on using a killerRabbit object to demonstrates things. A killer rabbit, I expect, is a lot of fun to draw.
