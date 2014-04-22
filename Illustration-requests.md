@@ -6,8 +6,6 @@ As for style, I'm open to quite a lot of approaches. One thing I explicitly don'
 
 ## The mysterious computer
 
-[Philip Tyrer is working on this]
-
 In the introduction, there's this paragraph:
 
 ```
@@ -22,7 +20,6 @@ I don't want to do the obvious thing here (a robot and a human not understanding
 
 ## Universes of virtually unlimited complexity
 
-[Dyle MacGregor is working on this]
 This quote appear in the intro:
 
 ```
@@ -34,7 +31,6 @@ unlimited complexity can be created in the form of computer programs.
 A sprawling fantasy city or machine might work well here.
 
 ## Nesting
-[Dyle MacGregor is working on this]
 
 In chapter 2:
 
@@ -67,8 +63,6 @@ to also print pigs.
 ```
 
 ## Reduce
-
-[Philip Tyrer is working on this]
 
 Chapter 5:
 
