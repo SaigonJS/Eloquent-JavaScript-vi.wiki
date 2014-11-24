@@ -37,8 +37,8 @@ Once a translation is finished, talk to me. I'll gladly host it, and link to it 
 # Translations in progress:
 
 Russian: https://github.com/stonejs/eloquent-javascript-ru
+Portuguese (Brazilian): https://github.com/gabrielfgularte/Eloquent-JavaScript
 
 # Finished translations:
 
 None yet.
-
