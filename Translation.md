@@ -26,7 +26,7 @@ If you're stuck on this step, don't worry, just proceed with step 4, and once yo
 
 ## Step 4: translate
 
-Open, for example, `00_intro.txt` in your favorite text editor, and translate some of it to your language of choice. The book is written in AsciiDoc, which is a textual format somewhat like Markdown, but more powerful. See the [user guide](http://www.methods.co.nz/asciidoc/userguide.html) for details. Eloquent JavaScript defines a few extra macros (such as `(!interactive foo)` for text that should only appear in the interactive version of the book), but you can probably figure those out from looking at the existing text.
+Open, for example, `00_intro.txt` in your favorite text editor, and translate some of it to your language of choice. The book is written in AsciiDoc, which is a textual format somewhat like Markdown, but more powerful. See the [user guide](http://www.methods.co.nz/asciidoc/userguide.html) for details. Eloquent JavaScript defines a few extra macros (such as `(!interactive foo!)` for text that should only appear in the interactive version of the book), but you can probably figure those out from looking at the existing text.
 
 After you've translated a bit, _commit_ your changes with git, and _push_ them to your github repository to make them public. Do this often, at least at the end of every work session, both to keep a record of what you did when, and to make sure no work is lost.
 
