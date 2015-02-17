@@ -40,6 +40,8 @@ Russian: https://github.com/stonejs/eloquent-javascript-ru
 
 Portuguese (Brazilian): https://github.com/gabrielfgularte/Eloquent-JavaScript
 
+Spanish: https://github.com/hectorip/Eloquent-JavaScript-es
+
 # Finished translations:
 
 None yet.
