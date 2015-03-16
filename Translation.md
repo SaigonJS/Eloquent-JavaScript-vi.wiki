@@ -10,9 +10,9 @@ Work on Eloquent JavaScript was (and is) tracked in git, and its [github reposit
 
 If you need to learn git, I can't recommend a specific tutorial, but there are lots online, so look around, and see which one works for you.
 
-## Step 2: publicly clone this repository
+## Step 2: publicly fork this repository
 
-Github allows users to _clone_ repositories, that is, to create a copy that they can add additional changes to. Such clones are, by default, public, which means that everybody can see them, and clone them again to do more work on them. This is a good thing. It means that your work can be found, and stays around for other people to use even if you abandon it.
+Github allows users to _fork_ repositories, that is, to create a copy that they can add additional changes to. Such forks are, by default, public, which means that everybody can see them, and fork them again to do more work on them. This is a good thing. It means that your work can be found, and stays around for other people to use even if you abandon it.
 
 Once you've done this, edit this wiki page and add a link to your fork to the bottom, along with the language that you are translating to.
 
