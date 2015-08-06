@@ -38,7 +38,7 @@ Once a translation is finished, talk to me. I'll gladly host it, and link to it 
 
 Russian: https://github.com/stonejs/eloquent-javascript-ru
 
-Portuguese (Brazilian): https://github.com/gabrielfgularte/Eloquent-JavaScript
+Portuguese (Brazilian): https://github.com/braziljs/eloquente-javascript/
 
 Spanish: https://github.com/hectorip/Eloquent-JavaScript-es
 
